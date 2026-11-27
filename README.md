@@ -1,16 +1,57 @@
-## Hi there 👋
+# SILVERCROW
 
-<!--
-**silvercrow47/silvercrow47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Developer · Designer · 3D Creator
 
-Here are some ideas to get you started:
+> Exploring the intersection of software, design and creativity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an independent creator experimenting with software development, digital design, 3D animation and web experiences. This is where I document, build and showcase my projects.
+
+---
+
+## 01 — Featured Projects
+
+### [Quick-select](https://github.com/silvercrow47/Quick-select)
+
+A Windows quick-access launcher inspired by radial menus found in games.
+
+- **Tech:** C++
+- **Platform:** Windows
+- **Status:** In development
+
+---
+
+## 02 — What I Create
+
+| Field | Focus |
+|---|---|
+| **Software** | Desktop applications, utilities and experiments |
+| **3D & Animation** | Modelling, rendering and motion |
+| **UI / UX Design** | Interfaces, layouts and visual concepts |
+| **Web Development** | Websites and interactive experiences |
+
+---
+
+## 03 — Tech & Tools
+
+**Languages & Development**
+
+`C++` `HTML` `CSS` `JavaScript`
+
+**Creative Tools**
+
+`Blender` `Visual Studio` `Figma`
+
+> This list will evolve as I continue learning and building.
+
+---
+
+## 04 — Currently
+
+- Building **Quick-select**
+- Experimenting with desktop application development
+- Exploring 3D animation and digital design
+- Developing new creative projects
+
+---
+
+<sub>Designed, built and continuously evolving.</sub>
