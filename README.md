@@ -1,6 +1,6 @@
 ![Silvercrow Banner](assets/banner.png)
 
-# SILVERCROW
+# : LEGENDARY K47.
 ### Developer · Designer · 3D Creator
 
 
