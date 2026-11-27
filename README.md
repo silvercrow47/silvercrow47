@@ -23,14 +23,36 @@ A Windows quick-access launcher inspired by radial menus found in games.
 
 ---
 
-## 02 — What I Create
+## 02 — My Creative Fields
 
-| Field | Focus |
-|---|---|
-| **Software** | Desktop applications, utilities and experiments |
-| **3D & Animation** | Modelling, rendering and motion |
-| **UI / UX Design** | Interfaces, layouts and visual concepts |
-| **Web Development** | Websites and interactive experiences |
+### 🖥️ 01. Applications
+Desktop applications, software utilities and experimental tools.
+
+**Featured project:**
+- [Quick-select](https://github.com/silvercrow47/Quick-select) — Windows radial quick-access launcher built with C++.
+
+### 🎬 02. 3D & Animation
+3D modelling, animation, rendering, environments and visual experiments.
+
+*Projects coming soon.*
+
+### 🎨 03. Graphic & UI Design
+Graphic design, interface design, visual identities, layouts and creative concepts.
+
+*Projects coming soon.*
+
+### 🌐 04. Web Development
+Websites, landing pages, web applications and interactive experiences.
+
+*Projects coming soon.*
+
+---
+
+## 03 — Project Philosophy
+
+Every project is an opportunity to experiment, learn and create something useful or visually interesting.
+
+Some projects are open-source, some are visual showcases, and others are experiments in progress.
 
 ---
 
@@ -38,7 +60,7 @@ A Windows quick-access launcher inspired by radial menus found in games.
 
 **Languages & Development**
 
-`C++` `HTML` `CSS` `JavaScript`
+`C++` `HTML` `CSS` `JavaScript` `delphi`
 
 **Creative Tools**
 
